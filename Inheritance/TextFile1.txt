@@ -7,6 +7,15 @@
 	It is of different types.
 	1.Single Ineritance.
 	2.Multi-level Inheritance
+		Deriving a Child class for child class.
+
 	3.Multiple Inheritnce.
+		Deriving Single Child class from two or more Parent class.
+
 	4.Hierarchical Inheritance.
+		Derving Two Child classes from Single a Base Class.
+
 	5.Hybrid Inheritance.
+		It is the combination of two inheritances.
+
+		Combination of MultiLevel , Multiple Inheritance.

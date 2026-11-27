@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>Inheritance.Class7</StartupObject>
+    <StartupObject>Inheritance.Class9</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -47,20 +47,31 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Address.cs" />
+    <Compile Include="BaseClass.cs" />
     <Compile Include="BasicCalcy.cs" />
+    <Compile Include="Child1.cs" />
+    <Compile Include="Child2.cs" />
+    <Compile Include="Child3.cs" />
     <Compile Include="Class1.cs" />
+    <Compile Include="Class10.cs" />
     <Compile Include="Class2.cs" />
     <Compile Include="Class3.cs" />
     <Compile Include="Class4.cs" />
     <Compile Include="Class5.cs" />
     <Compile Include="Class6.cs" />
     <Compile Include="Class7.cs" />
+    <Compile Include="Class8.cs" />
+    <Compile Include="Class9.cs" />
     <Compile Include="Customer.cs" />
     <Compile Include="Demo.cs" />
     <Compile Include="Deparatment.cs" />
     <Compile Include="Employee.cs" />
+    <Compile Include="HA.cs" />
+    <Compile Include="HB.cs" />
+    <Compile Include="HC.cs" />
     <Compile Include="IA.cs" />
     <Compile Include="IB.cs" />
+    <Compile Include="IHD.cs" />
     <Compile Include="ITest.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
