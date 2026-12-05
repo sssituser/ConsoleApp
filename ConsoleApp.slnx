@@ -9,6 +9,7 @@
   <Project Path="ConsoleApp/ConsoleApp.csproj" Id="58879ce3-2f5d-45ab-9f83-fed0b52535b9" />
   <Project Path="ConsoleAppConstructorInheritance/ConsoleAppConstructorInheritance.csproj" Id="e46e0db6-1017-42b8-baa5-06872641a6f3" />
   <Project Path="ConsoleAppConstructors/ConsoleAppConstructors.csproj" Id="785c13bd-fc28-41c8-8bd7-69a5b65456b6" />
+  <Project Path="ConsoleAppGenerics/ConsoleAppGenerics.csproj" Id="02e9f123-dbc0-42d3-af46-22b9c80352b0" />
   <Project Path="ConsoleAppMethods/ConsoleAppMethods.csproj" Id="8b100838-b9e8-4c71-b5ee-d9ed55be2b37" />
   <Project Path="ConsoleAppProperties/ConsoleAppProperties.csproj" Id="1a764c8e-0c62-4085-ac99-2bb6745bdeed" />
   <Project Path="ConsoleAppRectangularArray/ConsoleAppRectangularArray.csproj" Id="91770d46-8373-4d34-99eb-ac29ac6091cf" />
