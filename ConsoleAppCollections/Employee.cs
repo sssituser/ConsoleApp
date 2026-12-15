@@ -24,13 +24,27 @@ namespace ConsoleAppCollections
 
         public int CompareTo (Employee other)
         {
-            if (this.EmpId < other.EmpId) 
-            {
-                return -1;
-            }
-            if (this.EmpId > other.EmpId)
+            // ID Compmare
+            //if (this.EmpId < other.EmpId)
+            //{
+            //    return -1 ;
+            //}
+            //if (this.EmpId > other.EmpId)
+            //{
+            //    return 1;
+            //}
+            //return 0 ;
+
+            // Namewise compare
+            //return this.EmpName.CompareTo(other.EmpName);
+
+            if (this.EmpSal < other.EmpSal)
             {
                 return 1;
+            }
+            if (this.EmpSal > other.EmpSal)
+            {
+                return -1;
             }
             return 0;
         }

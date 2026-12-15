@@ -33,7 +33,7 @@ namespace ConsoleAppCollections
                 Console.WriteLine(emp);
             }
            
-            al.Sort();
+            al.Sort(new EmployeeIdComparer());
             Console.WriteLine("Displaying the ArrayList after Sorting");
             Console.WriteLine("-------------------------------------------");
             Console.WriteLine("EmpId\tEmpName\tEmpSal");
