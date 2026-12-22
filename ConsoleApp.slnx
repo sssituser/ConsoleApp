@@ -10,6 +10,7 @@
   <Project Path="ConsoleAppCollections/ConsoleAppCollections.csproj" Id="b92014f5-0ed3-41f6-8946-10b8b0a5416e" />
   <Project Path="ConsoleAppConstructorInheritance/ConsoleAppConstructorInheritance.csproj" Id="e46e0db6-1017-42b8-baa5-06872641a6f3" />
   <Project Path="ConsoleAppConstructors/ConsoleAppConstructors.csproj" Id="785c13bd-fc28-41c8-8bd7-69a5b65456b6" />
+  <Project Path="ConsoleAppDeletegates/ConsoleAppDeletegates.csproj" Id="8944cd04-1b1d-45fe-8348-691f798155ee" />
   <Project Path="ConsoleAppGenerics/ConsoleAppGenerics.csproj" Id="02e9f123-dbc0-42d3-af46-22b9c80352b0" />
   <Project Path="ConsoleAppMethods/ConsoleAppMethods.csproj" Id="8b100838-b9e8-4c71-b5ee-d9ed55be2b37" />
   <Project Path="ConsoleAppProperties/ConsoleAppProperties.csproj" Id="1a764c8e-0c62-4085-ac99-2bb6745bdeed" />
@@ -19,6 +20,7 @@
   <Project Path="ErrorHadnlingProject/ErrorHadnlingProject.csproj" Id="a897d0fd-e521-4278-8a76-d7de13a0bcfa" />
   <Project Path="Inheritance/Inheritance.csproj" Id="37243728-cb60-4858-ac57-db432a2362e0" />
   <Project Path="LoopControlStructures/LoopControlStructures.csproj" Id="c5b94825-833f-4c57-a22e-b6571dad11dc" />
+  <Project Path="Mutitasking/Mutitasking.csproj" Id="002344df-86ea-4181-bb3d-909099268cf7" />
   <Project Path="OperatorsConsole/OperatorsConsole.csproj" Id="f919fb5d-5c83-412c-ad10-29f86af33ccf" />
   <Project Path="OppsConsoleApp/OppsConsoleApp.csproj" Id="bed36e92-30c8-4c51-9ebb-3e91f74e1b21" />
   <Project Path="Polymorphism/Polymorphism.csproj" Id="07e2b070-2068-4be1-9896-a2817fea9e31" />
