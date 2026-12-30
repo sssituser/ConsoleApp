@@ -11,6 +11,7 @@
   <Project Path="ConsoleAppConstructorInheritance/ConsoleAppConstructorInheritance.csproj" Id="e46e0db6-1017-42b8-baa5-06872641a6f3" />
   <Project Path="ConsoleAppConstructors/ConsoleAppConstructors.csproj" Id="785c13bd-fc28-41c8-8bd7-69a5b65456b6" />
   <Project Path="ConsoleAppDeletegates/ConsoleAppDeletegates.csproj" Id="8944cd04-1b1d-45fe-8348-691f798155ee" />
+  <Project Path="ConsoleAppFrontEnd/ConsoleAppFrontEnd.csproj" Id="8a1a625f-45ac-4a7a-b4be-1025c28a2c55" />
   <Project Path="ConsoleAppGenerics/ConsoleAppGenerics.csproj" Id="02e9f123-dbc0-42d3-af46-22b9c80352b0" />
   <Project Path="ConsoleAppMethods/ConsoleAppMethods.csproj" Id="8b100838-b9e8-4c71-b5ee-d9ed55be2b37" />
   <Project Path="ConsoleAppProperties/ConsoleAppProperties.csproj" Id="1a764c8e-0c62-4085-ac99-2bb6745bdeed" />
