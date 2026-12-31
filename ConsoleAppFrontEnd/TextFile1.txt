@@ -34,8 +34,8 @@ Ado.net communication can be done in two ways.
 	3. Execute the query
 	4. close the connection
 
-	Connection : Connection Object Responsible for providing the connection b/w
-		     front end  and backend.
+	Connection : Connection Object is Responsible for providing the connection b/w
+		     front-end(Application)  and backend.
 		     Connection object is also used to change the data base.
 		     We can open the connection, close the connection.
 		    
@@ -43,13 +43,17 @@ Ado.net communication can be done in two ways.
 		 dbname, database location , User Credentials.
 
 
+		 @"DataSource = localhost;
+		 InitialCatalog = DBNAME;
+		 Integrated Security = True;"
+
 
 
 
 	Command : Command object can hold the query in the CommandText Property,
-		  ExecuteNonQuery() : DML : Insert, delete, update return type Integer
-		  ExeccuteScalar()  : id, or name, or sal return type object
-		  ExecuteReader()   : In order to get all the records Return type 			 datareader object
+		  ExecuteNonQuery() rt->int : DML : Insert, delete, update return type Integer
+		  ExeccuteScalar()  rt->Object  : id, or name, or sal return type object
+		  ExecuteReader()   rt-dr : In order to get all the records Return type 			 datareader object
 			
 	DataReader : This object can hold the data which is coming the database.
 		     In order to fetch the data from datareader object.

@@ -20,6 +20,15 @@ namespace ConsoleAppFrontEnd
             Console.Write("Enter Employee Salary : ");
             int esal =int.Parse(Console.ReadLine());
 
+            BusinessLogic bl = new BusinessLogic();
+            if(bl.InsertEmployee(eid, ename, esal))
+            {
+                Console.WriteLine("Employee Inserted Successfully");
+            }
+            else
+            {
+                Console.WriteLine("Employee Insertion Failed");
+            }
             
 
         }
